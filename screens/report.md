@@ -172,92 +172,89 @@ dark: first open 4
 ![dark: first open 5](shots/037-dark-first-open-5.png)  
 dark: first open 5
 
-![dark: main screen](shots/038-dark-main-screen.png)  
+![dark: first open 6](shots/038-dark-first-open-6.png)  
+dark: first open 6
+
+![dark: main screen](shots/039-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab New to-do](shots/039-dark-tab-new-to-do.png)  
-dark: tab New to-do
+![dark: tab Start fresh](shots/040-dark-tab-start-fresh.png)  
+dark: tab Start fresh
 
-![dark: tab Today, tab 1 of 3](shots/040-dark-tab-today-tab-1-of-3.png)  
-dark: tab Today, tab 1 of 3
+![dark: tab Bring in a backup](shots/041-dark-tab-bring-in-a-backup.png)  
+dark: tab Bring in a backup
 
-![dark: tab Lists, tab 2 of 3](shots/041-dark-tab-lists-tab-2-of-3.png)  
-dark: tab Lists, tab 2 of 3
-
-![dark: tab Settings, tab 3 of 3](shots/042-dark-tab-settings-tab-3-of-3.png)  
-dark: tab Settings, tab 3 of 3
-
-![dark: settings](shots/043-dark-settings.png)  
+![dark: settings](shots/042-dark-settings.png)  
 dark: settings
 
-![Settings > Lists and look, Planner](shots/044-settings-lists-and-look-planner.png)  
-Settings > Lists and look, Planner
+![Settings > Lists and look, Sticky note](shots/043-settings-lists-and-look-sticky-note.png)  
+Settings > Lists and look, Sticky note
 
-- Settings > Lists and look, Planner: opened a new screen or dialog
+- Settings > Lists and look, Sticky note: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/045-settings-reminders-on.png)  
+![Settings > Reminders, On](shots/044-settings-reminders-on.png)  
 Settings > Reminders, On
 
 - Settings > Reminders, On: opened a new screen or dialog
 
-![Settings > Make it yours](shots/046-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/045-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/047-settings-accessibility.png)  
+![Settings > Accessibility](shots/046-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/048-settings-language-and-region.png)  
+![Settings > Language and region](shots/047-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/049-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/048-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/050-settings-accounts-and-sync.png)  
+![Settings > Accounts and sync](shots/049-settings-accounts-and-sync.png)  
 Settings > Accounts and sync
 
 - Settings > Accounts and sync: opened a new screen or dialog
 
-![Settings > Backups](shots/051-settings-backups.png)  
+![Settings > Backups](shots/050-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen or dialog
 
-![Settings > Move your data](shots/052-settings-move-your-data.png)  
+![Settings > Move your data](shots/051-settings-move-your-data.png)  
 Settings > Move your data
 
 - Settings > Move your data: opened a new screen or dialog
 
-![Settings > About Move your data](shots/053-settings-about-move-your-data.png)  
+![Settings > About Move your data](shots/052-settings-about-move-your-data.png)  
 Settings > About Move your data
 
 - Settings > About Move your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/054-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/053-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/055-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/054-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/056-settings-advanced.png)  
+![Settings > Advanced](shots/055-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/057-settings-about.png)  
+![Settings > About](shots/056-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -266,5 +263,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/058-app-drawer.png)  
+![app drawer](shots/057-app-drawer.png)  
 app drawer
