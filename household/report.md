@@ -22,130 +22,79 @@ light: first open 4
 ![light: first open 5](shots/005-light-first-open-5.png)  
 light: first open 5
 
-![light: joining the household](shots/006-light-joining-the-household.png)  
-light: joining the household
+![light: first open 6](shots/006-light-first-open-6.png)  
+light: first open 6
 
-![light: joined](shots/007-light-joined.png)  
-light: joined
+![light: first open 7](shots/007-light-first-open-7.png)  
+light: first open 7
+
+![light: first open 8](shots/008-light-first-open-8.png)  
+light: first open 8
+
+![light: joining the household](shots/009-light-joining-the-household.png)  
+light: joining the household
 
 - joined the test household (light)
 
-![light: main screen](shots/008-light-main-screen.png)  
+![light (joined): first open 1](shots/010-light-joined-first-open-1.png)  
+light (joined): first open 1
+
+![light (joined): first open 2](shots/011-light-joined-first-open-2.png)  
+light (joined): first open 2
+
+![light (joined): first open 3](shots/012-light-joined-first-open-3.png)  
+light (joined): first open 3
+
+![light (joined): first open 4](shots/013-light-joined-first-open-4.png)  
+light (joined): first open 4
+
+![light (joined): first open 5](shots/014-light-joined-first-open-5.png)  
+light (joined): first open 5
+
+![light: main screen](shots/015-light-main-screen.png)  
 light: main screen
 
-![light: tab New to-do](shots/009-light-tab-new-to-do.png)  
+![light: tab New to-do](shots/016-light-tab-new-to-do.png)  
 light: tab New to-do
 
-![light: tab Today, tab 1 of 3](shots/010-light-tab-today-tab-1-of-3.png)  
+![light: tab Today, tab 1 of 3](shots/017-light-tab-today-tab-1-of-3.png)  
 light: tab Today, tab 1 of 3
 
-![light: tab Lists, tab 2 of 3](shots/011-light-tab-lists-tab-2-of-3.png)  
+![light: tab Lists, tab 2 of 3](shots/018-light-tab-lists-tab-2-of-3.png)  
 light: tab Lists, tab 2 of 3
 
-![light: tab Settings, tab 3 of 3](shots/012-light-tab-settings-tab-3-of-3.png)  
+![light: tab Settings, tab 3 of 3](shots/019-light-tab-settings-tab-3-of-3.png)  
 light: tab Settings, tab 3 of 3
 
-![light: top bar Sort](shots/013-light-top-bar-sort.png)  
-light: top bar Sort
+![light: top bar No date](shots/020-light-top-bar-no-date.png)  
+light: top bar No date
 
-![light: top bar One column](shots/014-light-top-bar-one-column.png)  
-light: top bar One column
+![light: top bar Today](shots/021-light-top-bar-today.png)  
+light: top bar Today
 
-![light: top bar Pinned](shots/015-light-top-bar-pinned.png)  
-light: top bar Pinned
+![light: top bar Tomorrow](shots/022-light-top-bar-tomorrow.png)  
+light: top bar Tomorrow
 
-![light: top bar Shared](shots/016-light-top-bar-shared.png)  
-light: top bar Shared
+![light: top bar This weekend](shots/023-light-top-bar-this-weekend.png)  
+light: top bar This weekend
 
-![light: top bar Archived](shots/017-light-top-bar-archived.png)  
-light: top bar Archived
-
-![light: top bar To do, All done](shots/018-light-top-bar-to-do-all-done.png)  
-light: top bar To do, All done
-
-![light: top bar Pin To do](shots/019-light-top-bar-pin-to-do.png)  
-light: top bar Pin To do
-
-![light: top bar Groceries, Household, All done](shots/020-light-top-bar-groceries-household-all-done.png)  
-light: top bar Groceries, Household, All done
-
-![light: top bar Pin Groceries](shots/021-light-top-bar-pin-groceries.png)  
-light: top bar Pin Groceries
-
-![light: settings](shots/022-light-settings.png)  
+![light: settings](shots/024-light-settings.png)  
 light: settings
 
-![Settings > Lists and look, Planner](shots/023-settings-lists-and-look-planner.png)  
-Settings > Lists and look, Planner
+![Settings > Lists and look, Sticky note](shots/025-settings-lists-and-look-sticky-note.png)  
+Settings > Lists and look, Sticky note
 
-- Settings > Lists and look, Planner: opened a new screen or dialog
+- Settings > Lists and look, Sticky note: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/024-settings-reminders-on.png)  
+![Settings > Reminders, On](shots/026-settings-reminders-on.png)  
 Settings > Reminders, On
 
 - Settings > Reminders, On: opened a new screen or dialog
 
-![Settings > Make it yours](shots/025-settings-make-it-yours.png)  
-Settings > Make it yours
-
-- Settings > Make it yours: opened a new screen or dialog
-
-![Settings > Accessibility](shots/026-settings-accessibility.png)  
-Settings > Accessibility
-
-- Settings > Accessibility: opened a new screen or dialog
-
-![Settings > Language and region](shots/027-settings-language-and-region.png)  
-Settings > Language and region
-
-- Settings > Language and region: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/028-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/027-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
-
-![Settings > Accounts and sync](shots/029-settings-accounts-and-sync.png)  
-Settings > Accounts and sync
-
-- Settings > Accounts and sync: opened a new screen or dialog
-
-![Settings > Backups](shots/030-settings-backups.png)  
-Settings > Backups
-
-- Settings > Backups: opened a new screen or dialog
-
-![Settings > Your data](shots/031-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/032-settings-recycle-bin.png)  
-Settings > Recycle bin
-
-- Settings > Recycle bin: opened a new screen or dialog
-
-![Settings > About Recycle bin](shots/033-settings-about-recycle-bin.png)  
-Settings > About Recycle bin
-
-- Settings > About Recycle bin: opened a new screen or dialog
-
-![Settings > Privacy and security](shots/034-settings-privacy-and-security.png)  
-Settings > Privacy and security
-
-- Settings > Privacy and security: opened a new screen or dialog
-
-![Settings > Advanced](shots/035-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
-
-- Settings > Help: opened another app (com.android.chrome)
-
-![Settings > About](shots/036-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -157,5 +106,5 @@ Settings > About
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.9.3 on port 8787, data in /tmp/household-h5RfGP
+Plenty Connect 0.9.3 on port 8787, data in /tmp/household-BhiFiq
 ```
