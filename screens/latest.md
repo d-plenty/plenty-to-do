@@ -1,113 +1,273 @@
-# screens: success
+# screens: failure
 
-- commit: 9fa9ff2067184dea2000e10b0c1dceb3016a287c
+- commit: 9fd1f6af469d458dcc96e6d196a0a31afc5457b3
 - ref: main
-- run: https://github.com/d-plenty/plenty-to-do/actions/runs/47010767518
-- time: 2026-12-03T01:28:52Z
+- run: https://github.com/d-plenty/plenty-to-do/actions/runs/47021791824
+- time: 2026-12-03T02:43:55Z
 
 ## Errors
 ```
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:445:97 Unresolved reference 'plenty_your_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:495:46 Unresolved reference 'plenty_your_data_note'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:496:48 Unresolved reference 'plenty_everything_export_all'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:496:99 Unresolved reference 'plenty_everything_export_all_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:499:48 Unresolved reference 'plenty_everything_export_some'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:499:100 Unresolved reference 'plenty_everything_export_some_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:502:48 Unresolved reference 'plenty_everything_import_row'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:502:99 Unresolved reference 'plenty_everything_import_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:505:48 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:505:87 Unresolved reference 'plenty_move_row_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:512:33 Unresolved reference 'plenty_your_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:512:99 Unresolved reference 'plenty_your_data_desc'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyBackupLock.kt:73:44 Unresolved reference 'plenty_backup_password'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyBackupLock.kt:74:43 Unresolved reference 'plenty_backup_password_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:51:66 Unresolved reference 'plenty_everything_part_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:52:48 Unresolved reference 'plenty_everything_part_settings'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:53:47 Unresolved reference 'plenty_everything_part_connect'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:198:49 Unresolved reference 'plenty_everything_did_settings'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:209:53 Unresolved reference 'plenty_everything_did_connect'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:212:77 Unresolved reference 'plenty_everything_nothing'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:225:80 Unresolved reference 'plenty_everything_pick_title'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:225:130 Unresolved reference 'plenty_everything_export'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:253:24 Unresolved reference 'plenty_move_preparing'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:258:72 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:298:40 Unresolved reference 'plenty_everything_saved'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:298:78 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:313:36 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:326:79 Unresolved reference 'plenty_everything_not_ours'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:331:53 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:338:38 Unresolved reference 'plenty_everything_other_app'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:343:46 Unresolved reference 'plenty_everything_import_title'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:343:98 Unresolved reference 'plenty_everything_import'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:348:53 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyEverything.kt:351:82 Unresolved reference 'plenty_everything_import_title'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:114:64 Unresolved reference 'plenty_protect_password'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:115:65 Unresolved reference 'plenty_protect_again'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:117:32 Unresolved reference 'plenty_protect_title'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:118:14 Unresolved reference 'setView'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:118:64 Unresolved reference 'plenty_protect_body'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:119:41 Unresolved reference 'plenty_protect_lock'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:120:41 Unresolved reference 'plenty_protect_skip'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:120:64 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:120:67 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:125:83 Unresolved reference 'plenty_protect_too_short'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:126:89 Unresolved reference 'plenty_protect_mismatch'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:221:64 Unresolved reference 'plenty_protect_password'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:223:32 Unresolved reference 'plenty_protect_open_title'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:224:14 Unresolved reference 'setView'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:224:64 Unresolved reference 'plenty_protect_open_body'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:225:41 Unresolved reference 'plenty_protect_open'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:226:51 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:226:54 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:243:66 Unresolved reference 'plenty_protect_wrong'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:32:42 Unresolved reference 'plenty_scan_join_prompt'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:33:44 Unresolved reference 'plenty_scan_signin_prompt'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:34:42 Unresolved reference 'plenty_scan_receive_prompt'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:54:47 Unresolved reference 'plenty_scan_not_signin'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:54:90 Unresolved reference 'show'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:57:62 Unresolved reference 'plenty_scan_not_join'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:57:103 Unresolved reference 'show'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:50:49 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:52:65 Unresolved reference 'plenty_move_saved'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:84:32 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:84:97 Unresolved reference 'plenty_move_desc'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:86:32 Unresolved reference 'plenty_move_out'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:87:55 Unresolved reference 'plenty_move_save'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:87:85 Unresolved reference 'plenty_move_save_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:95:55 Unresolved reference 'plenty_move_share'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:95:86 Unresolved reference 'plenty_move_share_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:96:55 Unresolved reference 'plenty_move_nearby'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:96:87 Unresolved reference 'plenty_move_nearby_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:100:32 Unresolved reference 'plenty_move_in'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:101:55 Unresolved reference 'plenty_move_from_file'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:101:90 Unresolved reference 'plenty_move_from_file_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:108:55 Unresolved reference 'plenty_move_scan'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:108:85 Unresolved reference 'plenty_move_scan_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:111:53 Unresolved reference 'plenty_move_note'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:120:24 Unresolved reference 'plenty_move_preparing'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:125:63 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:136:24 Unresolved reference 'plenty_move_preparing'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:141:63 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:162:44 Unresolved reference 'plenty_move_nearby_done'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:165:28 Unresolved reference 'plenty_move_no_wifi'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:178:53 Unresolved reference 'plenty_move_nearby_qr'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:181:39 Unresolved reference 'plenty_move_nearby_hint'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:186:41 Unresolved reference 'plenty_done'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:187:14 Unresolved reference 'setOnDismissListener'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:20 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:44 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:81 Unresolved reference 'plenty_move_nearby'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:199:42 Unresolved reference 'plenty_move_other_app'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:202:57 Unresolved reference 'plenty_move_receive_confirm'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:202:142 Unresolved reference 'plenty_move_add'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:203:32 Unresolved reference 'plenty_move_receiving'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:206:53 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:211:151 Unresolved reference 'plenty_move_not_understood'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:214:49 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:227:64 Unresolved reference 'plenty_move_not_understood'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:233:24 Unresolved reference 'plenty_move_receiving'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:244:62 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:255:53 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:266:70 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:274:41 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:275:41 Unresolved reference 'plenty_move_row_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:50:29 Unresolved reference 'plenty_send_once_hint'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:55:33 Unresolved reference 'plenty_send_once_wifi'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:61:66 Unresolved reference 'plenty_send_once_qr'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:66:56 Unresolved reference 'plenty_send_once_too_big'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:71:41 Unresolved reference 'plenty_send_another_way'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:71:68 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:71:71 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:72:14 Unresolved reference 'setNegativeButton'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:72:41 Unresolved reference 'plenty_done'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:20 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:53 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:99 Unresolved reference 'plenty_send_once_title'.
+
+> Task :plenty-apps:commons:compileDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796265753910.json
+
+--
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':plenty-apps:commons:compileDebugKotlin' (registered by plugin 'com.android.internal.library').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: UNRESOLVED_REFERENCE
+       Kotlin compiler error
+         Unresolved reference 'plenty_your_data'.
+         Location: /home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:445
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+--
+* What went wrong:
+Execution failed for task ':app:processFossDebugResources' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     ERROR: /home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:117:9-120:56: AAPT: error: resource string/plenty_move_data (aka family.plenty.todo.debug:string/plenty_move_data) not found.
+         
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:32 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:409:32 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:69 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:413:72 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:417:60 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:59 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:418:62 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:419:63 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:419:66 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1040:84 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1040:87 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1049:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1050:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1051:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1052:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1182:50 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1342:65 'static field CONTENT_ITEM_TYPE: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1343:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1344:50 'static field PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:47 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:1345:50 'static field CUSTOM_PROTOCOL: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:28 'static field PROTOCOL_GOOGLE_TALK: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:28 'static field PROTOCOL_QQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:28 'static field PROTOCOL_JABBER: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:171:66 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:224:14 Unresolved reference 'setView'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:224:64 Unresolved reference 'plenty_protect_open_body'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:225:41 Unresolved reference 'plenty_protect_open'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:226:51 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:226:54 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyProtect.kt:243:66 Unresolved reference 'plenty_protect_wrong'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:32:42 Unresolved reference 'plenty_scan_join_prompt'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:33:44 Unresolved reference 'plenty_scan_signin_prompt'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:34:42 Unresolved reference 'plenty_scan_receive_prompt'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:54:47 Unresolved reference 'plenty_scan_not_signin'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:54:90 Unresolved reference 'show'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:57:62 Unresolved reference 'plenty_scan_not_join'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyScanActivity.kt:57:103 Unresolved reference 'show'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:50:49 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:52:65 Unresolved reference 'plenty_move_saved'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:84:32 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:84:97 Unresolved reference 'plenty_move_desc'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:86:32 Unresolved reference 'plenty_move_out'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:87:55 Unresolved reference 'plenty_move_save'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:87:85 Unresolved reference 'plenty_move_save_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:95:55 Unresolved reference 'plenty_move_share'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:95:86 Unresolved reference 'plenty_move_share_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:96:55 Unresolved reference 'plenty_move_nearby'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:96:87 Unresolved reference 'plenty_move_nearby_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:100:32 Unresolved reference 'plenty_move_in'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:101:55 Unresolved reference 'plenty_move_from_file'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:101:90 Unresolved reference 'plenty_move_from_file_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:108:55 Unresolved reference 'plenty_move_scan'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:108:85 Unresolved reference 'plenty_move_scan_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:111:53 Unresolved reference 'plenty_move_note'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:120:24 Unresolved reference 'plenty_move_preparing'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:125:63 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:136:24 Unresolved reference 'plenty_move_preparing'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:141:63 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:162:44 Unresolved reference 'plenty_move_nearby_done'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:165:28 Unresolved reference 'plenty_move_no_wifi'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:178:53 Unresolved reference 'plenty_move_nearby_qr'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:181:39 Unresolved reference 'plenty_move_nearby_hint'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:186:41 Unresolved reference 'plenty_done'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:187:14 Unresolved reference 'setOnDismissListener'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:20 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:44 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:191:81 Unresolved reference 'plenty_move_nearby'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:199:42 Unresolved reference 'plenty_move_other_app'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:202:57 Unresolved reference 'plenty_move_receive_confirm'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:202:142 Unresolved reference 'plenty_move_add'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:203:32 Unresolved reference 'plenty_move_receiving'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:206:53 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:211:151 Unresolved reference 'plenty_move_not_understood'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:214:49 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:227:64 Unresolved reference 'plenty_move_not_understood'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:233:24 Unresolved reference 'plenty_move_receiving'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:244:62 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:255:53 Unresolved reference 'plenty_move_failed'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:266:70 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:274:41 Unresolved reference 'plenty_move_data'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/PlentyTransferActivity.kt:275:41 Unresolved reference 'plenty_move_row_info'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:50:29 Unresolved reference 'plenty_send_once_hint'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:55:33 Unresolved reference 'plenty_send_once_wifi'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:61:66 Unresolved reference 'plenty_send_once_qr'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:66:56 Unresolved reference 'plenty_send_once_too_big'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:71:41 Unresolved reference 'plenty_send_another_way'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:71:68 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:71:71 Cannot infer type for implicit value parameter 'it'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:72:14 Unresolved reference 'setNegativeButton'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:72:41 Unresolved reference 'plenty_done'.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:14 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:20 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:53 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/share/SendOnce.kt:74:99 Unresolved reference 'plenty_send_once_title'.
 
-> Task :plenty-apps:commons:compileDebugJavaWithJavac
-> Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-
-> Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/Dialogs.kt:139:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/Dialogs.kt:216:127 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/Dialogs.kt:219:72 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/Dialogs.kt:243:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/MainActivity.kt:334:59 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/TodoSync.kt:83:15 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family/plenty/todo/WelcomeDialog.kt:57:89 Unnecessary non-null assertion (!!) on a non-null receiver of type 'AlertDialog'.
-
-> Task :app:compileFossDebugJavaWithJavac
-> Task :app:compressFossDebugJavaRes
-> Task :app:mergeFossDebugJavaResource
-> Task :app:dexBuilderFossDebug
-> Task :app:mergeProjectDexFossDebug
-> Task :app:mergeLibDexFossDebug
-> Task :app:packageFossDebug
-> Task :app:createFossDebugApkListingFileRedirect
-> Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796260879317.json
+> Task :plenty-apps:commons:compileDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796265753910.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/build/reports/problems/problems-report.html
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':plenty-apps:commons:compileDebugKotlin' (registered by plugin 'com.android.internal.library').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: UNRESOLVED_REFERENCE
+       Kotlin compiler error
+         Unresolved reference 'plenty_your_data'.
+         Location: /home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/family/plenty/settings/SharedPages.kt:445
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:processFossDebugResources' (registered by plugin 'com.android.internal.application').
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     ERROR: /home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:117:9-120:56: AAPT: error: resource string/plenty_move_data (aka family.plenty.todo.debug:string/plenty_move_data) not found.
+         
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+==============================================================================
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -115,19 +275,6 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 14s
-62 actionable tasks: 62 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-
-## light
-
-- Settings > Lists and look, Sticky note: opened another app (com.google.android.apps.nexuslauncher)
-
-## dark
-
-- Settings > Lists and look, Planner: opened another app (com.google.android.apps.nexuslauncher)
-
-## The icon on the home screen
-
-0 problems
+BUILD FAILED in 1m 26s
+47 actionable tasks: 47 executed
 ```
