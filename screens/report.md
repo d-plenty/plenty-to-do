@@ -1,4 +1,4 @@
-# Screen check: family.plenty.todo.debug
+# Screen check: org.plentysoftware.todo.debug
 
 ## Problems
 
@@ -22,128 +22,272 @@ light: first open 4
 ![light: first open 5](shots/005-light-first-open-5.png)  
 light: first open 5
 
-![light: first open 6](shots/006-light-first-open-6.png)  
-light: first open 6
-
-![light: first open 7](shots/007-light-first-open-7.png)  
-light: first open 7
-
-![light: first open 8](shots/008-light-first-open-8.png)  
-light: first open 8
-
-![light: main screen](shots/009-light-main-screen.png)  
+![light: main screen](shots/006-light-main-screen.png)  
 light: main screen
 
-![light: main screen: Sticky note. Each list a coloured sticky note](shots/010-light-main-screen-sticky-note-each-list-a-coloured-sticky-no.png)  
-light: main screen: Sticky note. Each list a coloured sticky note
-
-- light: main screen: opened Sticky note. Each list a coloured sticky note
-
-![light: tab New to-do](shots/011-light-tab-new-to-do.png)  
+![light: tab New to-do](shots/007-light-tab-new-to-do.png)  
 light: tab New to-do
 
-![light: tab Today, tab 1 of 3](shots/012-light-tab-today-tab-1-of-3.png)  
+![light: tab Today, tab 1 of 3](shots/008-light-tab-today-tab-1-of-3.png)  
 light: tab Today, tab 1 of 3
 
-![light: tab Lists, tab 2 of 3](shots/013-light-tab-lists-tab-2-of-3.png)  
+![light: tab Lists, tab 2 of 3](shots/009-light-tab-lists-tab-2-of-3.png)  
 light: tab Lists, tab 2 of 3
 
-![light: tab Settings, tab 3 of 3](shots/014-light-tab-settings-tab-3-of-3.png)  
+![light: tab Lists, tab 2 of 3: To do, Nothing on it yet](shots/010-light-tab-lists-tab-2-of-3-to-do-nothing-on-it-yet.png)  
+light: tab Lists, tab 2 of 3: To do, Nothing on it yet
+
+- light: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
+
+![light: tab Lists, tab 2 of 3: To do, Nothing on it yet > Change list (changed)](shots/011-light-tab-lists-tab-2-of-3-to-do-nothing-on-it-yet-change-li.png)  
+light: tab Lists, tab 2 of 3: To do, Nothing on it yet > Change list (changed)
+
+![light: tab Settings, tab 3 of 3](shots/012-light-tab-settings-tab-3-of-3.png)  
 light: tab Settings, tab 3 of 3
 
-![light: top bar No date](shots/015-light-top-bar-no-date.png)  
-light: top bar No date
+![light: top bar Sort](shots/013-light-top-bar-sort.png)  
+light: top bar Sort
 
-![light: top bar Today](shots/016-light-top-bar-today.png)  
-light: top bar Today
+![light: top bar One column](shots/014-light-top-bar-one-column.png)  
+light: top bar One column
 
-![light: top bar Tomorrow](shots/017-light-top-bar-tomorrow.png)  
-light: top bar Tomorrow
+![light: top bar Pinned](shots/015-light-top-bar-pinned.png)  
+light: top bar Pinned
 
-![light: top bar This weekend](shots/018-light-top-bar-this-weekend.png)  
-light: top bar This weekend
+![light: top bar Shared](shots/016-light-top-bar-shared.png)  
+light: top bar Shared
 
-![light: settings](shots/019-light-settings.png)  
+![light: top bar Archived](shots/017-light-top-bar-archived.png)  
+light: top bar Archived
+
+![light: top bar To do, Nothing on it yet](shots/018-light-top-bar-to-do-nothing-on-it-yet.png)  
+light: top bar To do, Nothing on it yet
+
+![light: top bar Pin To do](shots/019-light-top-bar-pin-to-do.png)  
+light: top bar Pin To do
+
+![light: top bar New list](shots/020-light-top-bar-new-list.png)  
+light: top bar New list
+
+![light: settings](shots/021-light-settings.png)  
 light: settings
 
-![Settings > Lists and look, Sticky note](shots/020-settings-lists-and-look-sticky-note.png)  
-Settings > Lists and look, Sticky note
+![Settings > Lists and look, Planner](shots/022-settings-lists-and-look-planner.png)  
+Settings > Lists and look, Planner
 
-- Settings > Lists and look, Sticky note: opened a new screen or dialog
+- Settings > Lists and look, Planner: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/021-settings-reminders-on.png)  
+![Settings > Reminders, On](shots/023-settings-reminders-on.png)  
 Settings > Reminders, On
 
 - Settings > Reminders, On: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/022-settings-plenty-connect.png)  
+![Settings > Make it yours](shots/024-settings-make-it-yours.png)  
+Settings > Make it yours
+
+- Settings > Make it yours: opened a new screen or dialog
+
+![Settings > Accessibility](shots/025-settings-accessibility.png)  
+Settings > Accessibility
+
+- Settings > Accessibility: opened a new screen or dialog
+
+![Settings > Language and region](shots/026-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/027-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
+
+![Settings > Accounts and sync](shots/028-settings-accounts-and-sync.png)  
+Settings > Accounts and sync
+
+- Settings > Accounts and sync: opened a new screen or dialog
+
+![Settings > Backups](shots/029-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
+
+![Settings > Your data](shots/030-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/031-settings-recycle-bin.png)  
+Settings > Recycle bin
+
+- Settings > Recycle bin: opened a new screen or dialog
+
+![Settings > About Recycle bin](shots/032-settings-about-recycle-bin.png)  
+Settings > About Recycle bin
+
+- Settings > About Recycle bin: opened a new screen or dialog
+
+![Settings > Privacy and security](shots/033-settings-privacy-and-security.png)  
+Settings > Privacy and security
+
+- Settings > Privacy and security: opened a new screen or dialog
+
+![Settings > Advanced](shots/034-settings-advanced.png)  
+Settings > Advanced
+
+- Settings > Advanced: opened a new screen or dialog
+
+- Settings > Help: opened another app (com.android.chrome)
+
+![Settings > About](shots/035-settings-about.png)  
+Settings > About
+
+- Settings > About: opened a new screen or dialog
 
 
 ## dark
 
 
-![dark: first open 1](shots/023-dark-first-open-1.png)  
+![dark: first open 1](shots/036-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/024-dark-first-open-2.png)  
+![dark: first open 2](shots/037-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/025-dark-first-open-3.png)  
+![dark: first open 3](shots/038-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: first open 4](shots/026-dark-first-open-4.png)  
+![dark: first open 4](shots/039-dark-first-open-4.png)  
 dark: first open 4
 
-![dark: first open 5](shots/027-dark-first-open-5.png)  
+![dark: first open 5](shots/040-dark-first-open-5.png)  
 dark: first open 5
 
-![dark: first open 6](shots/028-dark-first-open-6.png)  
-dark: first open 6
-
-![dark: first open 7](shots/029-dark-first-open-7.png)  
-dark: first open 7
-
-![dark: main screen](shots/030-dark-main-screen.png)  
+![dark: main screen](shots/041-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab New to-do](shots/031-dark-tab-new-to-do.png)  
+![dark: tab New to-do](shots/042-dark-tab-new-to-do.png)  
 dark: tab New to-do
 
-![dark: tab Today, tab 1 of 3](shots/032-dark-tab-today-tab-1-of-3.png)  
+![dark: tab Today, tab 1 of 3](shots/043-dark-tab-today-tab-1-of-3.png)  
 dark: tab Today, tab 1 of 3
 
-![dark: tab Lists, tab 2 of 3](shots/033-dark-tab-lists-tab-2-of-3.png)  
+![dark: tab Lists, tab 2 of 3](shots/044-dark-tab-lists-tab-2-of-3.png)  
 dark: tab Lists, tab 2 of 3
 
-![dark: tab Settings, tab 3 of 3](shots/034-dark-tab-settings-tab-3-of-3.png)  
+![dark: tab Lists, tab 2 of 3: To do, Nothing on it yet](shots/045-dark-tab-lists-tab-2-of-3-to-do-nothing-on-it-yet.png)  
+dark: tab Lists, tab 2 of 3: To do, Nothing on it yet
+
+- dark: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
+
+![dark: tab Lists, tab 2 of 3: To do, Nothing on it yet > Change list (changed)](shots/046-dark-tab-lists-tab-2-of-3-to-do-nothing-on-it-yet-change-lis.png)  
+dark: tab Lists, tab 2 of 3: To do, Nothing on it yet > Change list (changed)
+
+![dark: tab Settings, tab 3 of 3](shots/047-dark-tab-settings-tab-3-of-3.png)  
 dark: tab Settings, tab 3 of 3
 
-![dark: top bar No date](shots/035-dark-top-bar-no-date.png)  
-dark: top bar No date
+![dark: top bar Sort](shots/048-dark-top-bar-sort.png)  
+dark: top bar Sort
 
-![dark: top bar Today](shots/036-dark-top-bar-today.png)  
-dark: top bar Today
+![dark: top bar One column](shots/049-dark-top-bar-one-column.png)  
+dark: top bar One column
 
-![dark: top bar Tomorrow](shots/037-dark-top-bar-tomorrow.png)  
-dark: top bar Tomorrow
+![dark: top bar Pinned](shots/050-dark-top-bar-pinned.png)  
+dark: top bar Pinned
 
-![dark: top bar This weekend](shots/038-dark-top-bar-this-weekend.png)  
-dark: top bar This weekend
+![dark: top bar Shared](shots/051-dark-top-bar-shared.png)  
+dark: top bar Shared
 
-![dark: settings](shots/039-dark-settings.png)  
+![dark: top bar Archived](shots/052-dark-top-bar-archived.png)  
+dark: top bar Archived
+
+![dark: top bar To do, Nothing on it yet](shots/053-dark-top-bar-to-do-nothing-on-it-yet.png)  
+dark: top bar To do, Nothing on it yet
+
+![dark: top bar Pin To do](shots/054-dark-top-bar-pin-to-do.png)  
+dark: top bar Pin To do
+
+![dark: top bar New list](shots/055-dark-top-bar-new-list.png)  
+dark: top bar New list
+
+![dark: settings](shots/056-dark-settings.png)  
 dark: settings
 
-![Settings > Lists and look, Planner](shots/040-settings-lists-and-look-planner.png)  
+![Settings > Lists and look, Planner](shots/057-settings-lists-and-look-planner.png)  
 Settings > Lists and look, Planner
 
 - Settings > Lists and look, Planner: opened a new screen or dialog
+
+![Settings > Reminders, On](shots/058-settings-reminders-on.png)  
+Settings > Reminders, On
+
+- Settings > Reminders, On: opened a new screen or dialog
+
+![Settings > Make it yours](shots/059-settings-make-it-yours.png)  
+Settings > Make it yours
+
+- Settings > Make it yours: opened a new screen or dialog
+
+![Settings > Accessibility](shots/060-settings-accessibility.png)  
+Settings > Accessibility
+
+- Settings > Accessibility: opened a new screen or dialog
+
+![Settings > Language and region](shots/061-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
+
+![Settings > Plenty Connect](shots/062-settings-plenty-connect.png)  
+Settings > Plenty Connect
+
+- Settings > Plenty Connect: opened a new screen or dialog
+
+![Settings > Accounts and sync](shots/063-settings-accounts-and-sync.png)  
+Settings > Accounts and sync
+
+- Settings > Accounts and sync: opened a new screen or dialog
+
+![Settings > Backups](shots/064-settings-backups.png)  
+Settings > Backups
+
+- Settings > Backups: opened a new screen or dialog
+
+![Settings > Your data](shots/065-settings-your-data.png)  
+Settings > Your data
+
+- Settings > Your data: opened a new screen or dialog
+
+![Settings > Recycle bin](shots/066-settings-recycle-bin.png)  
+Settings > Recycle bin
+
+- Settings > Recycle bin: opened a new screen or dialog
+
+![Settings > About Recycle bin](shots/067-settings-about-recycle-bin.png)  
+Settings > About Recycle bin
+
+- Settings > About Recycle bin: opened a new screen or dialog
+
+![Settings > Privacy and security](shots/068-settings-privacy-and-security.png)  
+Settings > Privacy and security
+
+- Settings > Privacy and security: opened a new screen or dialog
+
+![Settings > Advanced](shots/069-settings-advanced.png)  
+Settings > Advanced
+
+- Settings > Advanced: opened a new screen or dialog
+
+- Settings > Help: opened another app (com.android.chrome)
+
+![Settings > About](shots/070-settings-about.png)  
+Settings > About
+
+- Settings > About: opened a new screen or dialog
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/041-app-drawer.png)  
+![app drawer](shots/071-app-drawer.png)  
 app drawer
