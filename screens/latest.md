@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: c69bd7b9f7f11f59fa2fa18623bb6aba05e1a9f7
+- commit: 73e0a5c8e94fa26f76f65707ea00b6d5dfc68d5f
 - ref: main
-- run: https://github.com/d-plenty/plenty-to-do/actions/runs/47094115786
-- time: 2026-12-03T11:38:47Z
+- run: https://github.com/d-plenty/plenty-to-do/actions/runs/47107194320
+- time: 2026-12-03T12:47:03Z
 
 ## Errors
 ```
@@ -77,7 +77,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796296706166.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796301395664.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/build/reports/problems/problems-report.html
 
@@ -87,13 +87,13 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 51s
+BUILD SUCCESSFUL in 2m 27s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
 ## light
 
-- Settings > Lists and look, Sticky note: opened a new screen or dialog
+- Settings > Lists and look, Planner: opened a new screen or dialog
 - Settings > Reminders, On: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
@@ -111,7 +111,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## dark
 
-- Settings > Lists and look, Planner: opened a new screen or dialog
+- Settings > Lists and look, Sticky note: opened a new screen or dialog
 - Settings > Reminders, On: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
