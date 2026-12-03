@@ -1,9 +1,9 @@
 # screens: cancelled
 
-- commit: 84cf8bd1b233f0511a52c20a4fb9f2ae6dd36680
+- commit: 91e452155e6aa68331f8918b997965a07531b1e3
 - ref: main
-- run: https://github.com/d-plenty/plenty-to-do/actions/runs/47111998426
-- time: 2026-12-03T13:19:50Z
+- run: https://github.com/d-plenty/plenty-to-do/actions/runs/47114549482
+- time: 2026-12-03T13:36:01Z
 
 ## Errors
 ```
@@ -117,7 +117,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/family
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796303406488.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796304250563.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 23s
+BUILD SUCCESSFUL in 1m 48s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
