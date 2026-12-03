@@ -45,83 +45,104 @@ light: tab Lists, tab 2 of 3
 ![light: tab Settings, tab 3 of 3](shots/012-light-tab-settings-tab-3-of-3.png)  
 light: tab Settings, tab 3 of 3
 
-![light: top bar No date](shots/013-light-top-bar-no-date.png)  
-light: top bar No date
+![light: top bar Sort](shots/013-light-top-bar-sort.png)  
+light: top bar Sort
 
-![light: top bar Today](shots/014-light-top-bar-today.png)  
-light: top bar Today
+![light: top bar One column](shots/014-light-top-bar-one-column.png)  
+light: top bar One column
 
-![light: settings](shots/015-light-settings.png)  
+![light: top bar Pinned](shots/015-light-top-bar-pinned.png)  
+light: top bar Pinned
+
+![light: top bar Shared](shots/016-light-top-bar-shared.png)  
+light: top bar Shared
+
+![light: top bar Archived](shots/017-light-top-bar-archived.png)  
+light: top bar Archived
+
+![light: top bar To do, All done](shots/018-light-top-bar-to-do-all-done.png)  
+light: top bar To do, All done
+
+![light: top bar Pin To do](shots/019-light-top-bar-pin-to-do.png)  
+light: top bar Pin To do
+
+![light: top bar Groceries, Household, All done](shots/020-light-top-bar-groceries-household-all-done.png)  
+light: top bar Groceries, Household, All done
+
+![light: top bar Pin Groceries](shots/021-light-top-bar-pin-groceries.png)  
+light: top bar Pin Groceries
+
+![light: settings](shots/022-light-settings.png)  
 light: settings
 
-![Settings > Lists and look, Planner](shots/016-settings-lists-and-look-planner.png)  
+![Settings > Lists and look, Planner](shots/023-settings-lists-and-look-planner.png)  
 Settings > Lists and look, Planner
 
 - Settings > Lists and look, Planner: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/017-settings-reminders-on.png)  
+![Settings > Reminders, On](shots/024-settings-reminders-on.png)  
 Settings > Reminders, On
 
 - Settings > Reminders, On: opened a new screen or dialog
 
-![Settings > Make it yours](shots/018-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/025-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/019-settings-accessibility.png)  
+![Settings > Accessibility](shots/026-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/020-settings-language-and-region.png)  
+![Settings > Language and region](shots/027-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/021-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/028-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Accounts and sync](shots/022-settings-accounts-and-sync.png)  
+![Settings > Accounts and sync](shots/029-settings-accounts-and-sync.png)  
 Settings > Accounts and sync
 
 - Settings > Accounts and sync: opened a new screen or dialog
 
-![Settings > Backups](shots/023-settings-backups.png)  
+![Settings > Backups](shots/030-settings-backups.png)  
 Settings > Backups
 
 - Settings > Backups: opened a new screen or dialog
 
-![Settings > Your data](shots/024-settings-your-data.png)  
+![Settings > Your data](shots/031-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/025-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/032-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/026-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/033-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/027-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/034-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/028-settings-advanced.png)  
+![Settings > Advanced](shots/035-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/029-settings-about.png)  
+![Settings > About](shots/036-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -136,5 +157,5 @@ Settings > About
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.9.3 on port 8787, data in /tmp/household-3I6tU9
+Plenty Connect 0.9.3 on port 8787, data in /tmp/household-h5RfGP
 ```
