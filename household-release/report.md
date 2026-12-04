@@ -185,7 +185,7 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_3ELD_85E.", "removed", null], ["Work phone", "dev_8Ht80cSI.", "on", null], ["Google sdk_gphone64_x86_64", "dev_CjLY9X-Z.", "on", null]], "records": {"todo": {"dev_8Ht80cSI.": 2, "dev_CjLY9X-Z.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_stGnF6dA.", "removed", null], ["Work phone", "dev_aIPFWBys.", "on", null], ["Google sdk_gphone64_x86_64", "dev_xsF3G66D.", "on", null]], "records": {"todo": {"dev_aIPFWBys.": 2, "dev_xsF3G66D.": 2, "(other)": 1}}}
 
 ![reinstalled: first open 1](shots/042-reinstalled-first-open-1.png)  
 reinstalled: first open 1
@@ -202,7 +202,7 @@ reinstalled: after Use Plenty Connect
 ![reinstalled: first open 4](shots/046-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_3ELD_85E.", "removed", null], ["Work phone", "dev_8Ht80cSI.", "on", null], ["Google sdk_gphone64_x86_64", "dev_CjLY9X-Z.", "removed", "dev_fOhihX3Hu70z"], ["Google sdk_gphone64_x86_64", "dev_fOhihX3H.", "on", null]], "records": {"todo": {"dev_8Ht80cSI.": 2, "dev_fOhihX3H.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_stGnF6dA.", "removed", null], ["Work phone", "dev_aIPFWBys.", "on", null], ["Google sdk_gphone64_x86_64", "dev_xsF3G66D.", "removed", "dev_2Tmu7iTFTOQn"], ["Google sdk_gphone64_x86_64", "dev_2Tmu7iTF.", "on", null]], "records": {"todo": {"dev_2Tmu7iTF.": 2, "dev_aIPFWBys.": 2, "(other)": 1}}}
 
 ![reinstalled: main screen](shots/047-reinstalled-main-screen.png)  
 reinstalled: main screen
@@ -219,5 +219,5 @@ reinstalled: main screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.0 on port 8787, data in /tmp/household-cPHqgp
+Plenty Connect 0.11.1 on port 8787, data in /tmp/household-3wQOgS
 ```
