@@ -1,9 +1,9 @@
 # screens: success
 
 - commit: 2bbb2d7ff892b092fc567c93fb8d40896c86b77d
-- ref: todo-0.9.0
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47235765305
-- time: 2026-12-04T00:46:01Z
+- ref: main
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47240160456
+- time: 2026-12-04T01:23:48Z
 
 ## Errors
 ```
@@ -55,7 +55,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796344261283.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796346584443.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/build/reports/problems/problems-report.html
 
@@ -65,7 +65,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 49s
+BUILD SUCCESSFUL in 1m 25s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
