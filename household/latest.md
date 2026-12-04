@@ -1,16 +1,15 @@
 # household: success
 
-- commit: 950596a7869ac3fb3f158ffb37d1e835bc918890
-- ref: todo-0.9.0
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47230509684
-- time: 2026-12-04T00:38:35Z
+- commit: 2bbb2d7ff892b092fc567c93fb8d40896c86b77d
+- ref: main
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47240160850
+- time: 2026-12-04T01:24:18Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
@@ -79,7 +78,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796343614601.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796346775883.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -89,7 +88,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 34s
+BUILD SUCCESSFUL in 1m 41s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -103,6 +102,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## light
 
+- light: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
 - Settings > Lists and look, Planner: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
@@ -127,7 +127,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_NO9zSq0f.", "removed", null], ["Work phone", "dev_2p1VCy8k.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pftHHAOC.", "on", null]], "records": {"todo": {"dev_2p1VCy8k.": 2, "dev_pftHHAOC.": 2, "(other)": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_NO9zSq0f.", "removed", null], ["Work phone", "dev_2p1VCy8k.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pftHHAOC.", "removed", "dev_x859-ju-pbOj"], ["Google sdk_gphone64_x86_64", "dev_x859-ju-.", "on", null]], "records": {"todo": {"dev_2p1VCy8k.": 2, "dev_x859-ju-.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_0G-u_XsJ.", "removed", null], ["Work phone", "dev_pqQMMVHL.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9acqWksS.", "on", null]], "records": {"todo": {"dev_9acqWksS.": 2, "dev_pqQMMVHL.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_0G-u_XsJ.", "removed", null], ["Work phone", "dev_pqQMMVHL.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9acqWksS.", "removed", "dev_G_GgdngFYv-D"], ["Google sdk_gphone64_x86_64", "dev_G_GgdngF.", "on", null]], "records": {"todo": {"dev_G_GgdngF.": 2, "dev_pqQMMVHL.": 2, "(other)": 1}}}
 2 problems
 ```

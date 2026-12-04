@@ -41,113 +41,142 @@ light: tab Today, tab 1 of 3
 ![light: tab Lists, tab 2 of 3](shots/009-light-tab-lists-tab-2-of-3.png)  
 light: tab Lists, tab 2 of 3
 
-![light: tab Settings, tab 3 of 3](shots/010-light-tab-settings-tab-3-of-3.png)  
+![light: tab Lists, tab 2 of 3: To do, Nothing on it yet](shots/010-light-tab-lists-tab-2-of-3-to-do-nothing-on-it-yet.png)  
+light: tab Lists, tab 2 of 3: To do, Nothing on it yet
+
+- light: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
+
+![light: tab Lists, tab 2 of 3: To do, Nothing on it yet > Change list (changed)](shots/011-light-tab-lists-tab-2-of-3-to-do-nothing-on-it-yet-change-li.png)  
+light: tab Lists, tab 2 of 3: To do, Nothing on it yet > Change list (changed)
+
+![light: tab Settings, tab 3 of 3](shots/012-light-tab-settings-tab-3-of-3.png)  
 light: tab Settings, tab 3 of 3
 
-![light: top bar No date](shots/011-light-top-bar-no-date.png)  
-light: top bar No date
+![light: top bar Sort](shots/013-light-top-bar-sort.png)  
+light: top bar Sort
 
-![light: top bar Today](shots/012-light-top-bar-today.png)  
-light: top bar Today
+![light: top bar One column](shots/014-light-top-bar-one-column.png)  
+light: top bar One column
 
-![light: settings](shots/013-light-settings.png)  
+![light: top bar Pinned](shots/015-light-top-bar-pinned.png)  
+light: top bar Pinned
+
+![light: top bar Shared](shots/016-light-top-bar-shared.png)  
+light: top bar Shared
+
+![light: top bar Archived](shots/017-light-top-bar-archived.png)  
+light: top bar Archived
+
+![light: top bar To do, Nothing on it yet](shots/018-light-top-bar-to-do-nothing-on-it-yet.png)  
+light: top bar To do, Nothing on it yet
+
+![light: top bar Pin To do](shots/019-light-top-bar-pin-to-do.png)  
+light: top bar Pin To do
+
+![light: top bar From your old phone (list), 1 to do](shots/020-light-top-bar-from-your-old-phone-list-1-to-do.png)  
+light: top bar From your old phone (list), 1 to do
+
+![light: top bar Pin From your old phone (list)](shots/021-light-top-bar-pin-from-your-old-phone-list.png)  
+light: top bar Pin From your old phone (list)
+
+![light: settings](shots/022-light-settings.png)  
 light: settings
 
-![Settings > Lists and look, Planner](shots/014-settings-lists-and-look-planner.png)  
+![Settings > Lists and look, Planner](shots/023-settings-lists-and-look-planner.png)  
 Settings > Lists and look, Planner
 
 - Settings > Lists and look, Planner: opened a new screen or dialog
 
-![Settings > Make it yours](shots/015-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/024-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/016-settings-accessibility.png)  
+![Settings > Accessibility](shots/025-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/017-settings-language-and-region.png)  
+![Settings > Language and region](shots/026-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/018-settings-reminders-on.png)  
+![Settings > Reminders, On](shots/027-settings-reminders-on.png)  
 Settings > Reminders, On
 
 - Settings > Reminders, On: opened a new screen or dialog
 
 - Settings > When someone changes a list: changed something on the page
 
-![Settings > When someone changes a list (changed)](shots/019-settings-when-someone-changes-a-list-changed.png)  
+![Settings > When someone changes a list (changed)](shots/028-settings-when-someone-changes-a-list-changed.png)  
 Settings > When someone changes a list (changed)
 
-![Settings > About When someone changes a list](shots/020-settings-about-when-someone-changes-a-list.png)  
+![Settings > About When someone changes a list](shots/029-settings-about-when-someone-changes-a-list.png)  
 Settings > About When someone changes a list
 
 - Settings > About When someone changes a list: opened a new screen or dialog
 
 - Settings > When a new list is added: changed something on the page
 
-![Settings > When a new list is added (changed)](shots/021-settings-when-a-new-list-is-added-changed.png)  
+![Settings > When a new list is added (changed)](shots/030-settings-when-a-new-list-is-added-changed.png)  
 Settings > When a new list is added (changed)
 
-![Settings > About When a new list is added](shots/022-settings-about-when-a-new-list-is-added.png)  
+![Settings > About When a new list is added](shots/031-settings-about-when-a-new-list-is-added.png)  
 Settings > About When a new list is added
 
 - Settings > About When a new list is added: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/023-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/032-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/024-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/033-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Home Assistant, Not linked on your server](shots/025-settings-home-assistant-not-linked-on-your-server.png)  
+![Settings > Home Assistant, Not linked on your server](shots/034-settings-home-assistant-not-linked-on-your-server.png)  
 Settings > Home Assistant, Not linked on your server
 
 - Settings > Home Assistant, Not linked on your server: opened a new screen or dialog
 
-![Settings > Your data](shots/026-settings-your-data.png)  
+![Settings > Your data](shots/035-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Backups, No backups yet](shots/027-settings-backups-no-backups-yet.png)  
+![Settings > Backups, No backups yet](shots/036-settings-backups-no-backups-yet.png)  
 Settings > Backups, No backups yet
 
 - Settings > Backups, No backups yet: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/028-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/037-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/029-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/038-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/030-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/039-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/031-settings-advanced.png)  
+![Settings > Advanced](shots/040-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/032-settings-about.png)  
+![Settings > About](shots/041-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -156,26 +185,26 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_NO9zSq0f.", "removed", null], ["Work phone", "dev_2p1VCy8k.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pftHHAOC.", "on", null]], "records": {"todo": {"dev_2p1VCy8k.": 2, "dev_pftHHAOC.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_0G-u_XsJ.", "removed", null], ["Work phone", "dev_pqQMMVHL.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9acqWksS.", "on", null]], "records": {"todo": {"dev_9acqWksS.": 2, "dev_pqQMMVHL.": 2, "(other)": 1}}}
 
-![reinstalled: first open 1](shots/033-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/042-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/034-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/043-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/035-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/044-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/036-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/045-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/037-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/046-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_NO9zSq0f.", "removed", null], ["Work phone", "dev_2p1VCy8k.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pftHHAOC.", "removed", "dev_x859-ju-pbOj"], ["Google sdk_gphone64_x86_64", "dev_x859-ju-.", "on", null]], "records": {"todo": {"dev_2p1VCy8k.": 2, "dev_x859-ju-.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_0G-u_XsJ.", "removed", null], ["Work phone", "dev_pqQMMVHL.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9acqWksS.", "removed", "dev_G_GgdngFYv-D"], ["Google sdk_gphone64_x86_64", "dev_G_GgdngF.", "on", null]], "records": {"todo": {"dev_G_GgdngF.": 2, "dev_pqQMMVHL.": 2, "(other)": 1}}}
 
-![reinstalled: main screen](shots/038-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/047-reinstalled-main-screen.png)  
 reinstalled: main screen
 # The test household
 
@@ -190,5 +219,5 @@ reinstalled: main screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.0 on port 8787, data in /tmp/household-ef0tdJ
+Plenty Connect 0.11.1 on port 8787, data in /tmp/household-tX18NY
 ```
