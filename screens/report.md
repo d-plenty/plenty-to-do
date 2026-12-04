@@ -129,10 +129,10 @@ Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Home Assistant, Connect to Plenty Connect first](shots/033-settings-home-assistant-connect-to-plenty-connect-first.png)  
-Settings > Home Assistant, Connect to Plenty Connect first
+![Settings > Home Assistant, Needs Plenty Connect](shots/033-settings-home-assistant-needs-plenty-connect.png)  
+Settings > Home Assistant, Needs Plenty Connect
 
-- Settings > Home Assistant, Connect to Plenty Connect first: opened a new screen or dialog
+- Settings > Home Assistant, Needs Plenty Connect: opened a new screen or dialog
 
 ![Settings > Your data](shots/034-settings-your-data.png)  
 Settings > Your data
@@ -297,10 +297,10 @@ Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Home Assistant, Connect to Plenty Connect first](shots/073-settings-home-assistant-connect-to-plenty-connect-first.png)  
-Settings > Home Assistant, Connect to Plenty Connect first
+![Settings > Home Assistant, Needs Plenty Connect](shots/073-settings-home-assistant-needs-plenty-connect.png)  
+Settings > Home Assistant, Needs Plenty Connect
 
-- Settings > Home Assistant, Connect to Plenty Connect first: opened a new screen or dialog
+- Settings > Home Assistant, Needs Plenty Connect: opened a new screen or dialog
 
 ![Settings > Your data](shots/074-settings-your-data.png)  
 Settings > Your data

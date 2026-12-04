@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 950596a7869ac3fb3f158ffb37d1e835bc918890
+- commit: 2bbb2d7ff892b092fc567c93fb8d40896c86b77d
 - ref: todo-0.9.0
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47230504124
-- time: 2026-12-04T00:07:26Z
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47235765305
+- time: 2026-12-04T00:46:01Z
 
 ## Errors
 ```
@@ -41,8 +41,8 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/pl
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:258:127 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:261:72 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:285:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/MainActivity.kt:352:59 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/TodoStore.kt:542:104 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/MainActivity.kt:353:59 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/TodoStore.kt:554:104 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/TodoSync.kt:92:15 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/WelcomeDialog.kt:57:94 Unnecessary non-null assertion (!!) on a non-null receiver of type 'AlertDialog'.
 
@@ -55,7 +55,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796341885838.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796344261283.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/build/reports/problems/problems-report.html
 
@@ -65,7 +65,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 22s
+BUILD SUCCESSFUL in 1m 49s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -92,7 +92,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Notification settings: opened another app (com.android.settings)
 - Settings > About Notification settings: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Home Assistant, Connect to Plenty Connect first: opened a new screen or dialog
+- Settings > Home Assistant, Needs Plenty Connect: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
 - Settings > Backups, No backups yet: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
@@ -117,7 +117,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Notification settings: opened another app (com.android.settings)
 - Settings > About Notification settings: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Home Assistant, Connect to Plenty Connect first: opened a new screen or dialog
+- Settings > Home Assistant, Needs Plenty Connect: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
 - Settings > Backups, No backups yet: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
