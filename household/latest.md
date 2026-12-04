@@ -2,22 +2,14 @@
 
 - commit: 2bbb2d7ff892b092fc567c93fb8d40896c86b77d
 - ref: main
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47240160850
-- time: 2026-12-04T01:24:18Z
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47257620305
+- time: 2026-12-04T03:31:50Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
@@ -78,7 +70,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796346775883.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796354224517.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -88,13 +80,20 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 41s
+BUILD SUCCESSFUL in 2m 15s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:342: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   tap(find(name) or n)          # change it back
-/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:342: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   tap(find(name) or n)          # change it back
+Screen: normal, 1080x2400
 
 ## Plenty Connect app first
 
@@ -103,7 +102,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 ## light
 
 - light: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
-- Settings > Lists and look, Planner: opened a new screen or dialog
+- Settings > Lists and look, Sticky note: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
@@ -127,7 +126,8 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_0G-u_XsJ.", "removed", null], ["Work phone", "dev_pqQMMVHL.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9acqWksS.", "on", null]], "records": {"todo": {"dev_9acqWksS.": 2, "dev_pqQMMVHL.": 2, "(other)": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_0G-u_XsJ.", "removed", null], ["Work phone", "dev_pqQMMVHL.", "on", null], ["Google sdk_gphone64_x86_64", "dev_9acqWksS.", "removed", "dev_G_GgdngFYv-D"], ["Google sdk_gphone64_x86_64", "dev_G_GgdngF.", "on", null]], "records": {"todo": {"dev_G_GgdngF.": 2, "dev_pqQMMVHL.": 2, "(other)": 1}}}
-2 problems
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_ic1ojzwv.", "removed", null], ["Work phone", "dev_F6OBKdP0.", "on", null], ["Google sdk_gphone64_x86_64", "dev_JYypnL6b.", "on", null]], "records": {"todo": {"dev_F6OBKdP0.": 2, "dev_JYypnL6b.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_ic1ojzwv.", "removed", null], ["Work phone", "dev_F6OBKdP0.", "on", null], ["Google sdk_gphone64_x86_64", "dev_JYypnL6b.", "removed", "dev_giVt-YlW0Hj6"], ["Google sdk_gphone64_x86_64", "dev_giVt-YlW.", "on", null]], "records": {"todo": {"dev_F6OBKdP0.": 2, "dev_giVt-YlW.": 2, "(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_ic1ojzwv.", "removed", null], ["Work phone", "dev_F6OBKdP0.", "on", null], ["Google sdk_gphone64_x86_64", "dev_JYypnL6b.", "removed", "dev_giVt-YlW0Hj6"], ["Google sdk_gphone64_x86_64", "dev_giVt-YlW.", "on", null]], "records": {"todo": {"dev_F6OBKdP0.": 2, "dev_giVt-YlW.": 2, "(other)": 1}}}
+0 problems
 ```
