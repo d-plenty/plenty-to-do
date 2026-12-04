@@ -2,16 +2,14 @@
 
 - commit: 2bbb2d7ff892b092fc567c93fb8d40896c86b77d
 - ref: main
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47257620305
-- time: 2026-12-04T03:35:00Z
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47267754745
+- time: 2026-12-04T04:53:38Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
@@ -43,10 +41,12 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:402:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:328:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:335:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:357:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:345:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
 > Task :plenty-apps:commons:compileReleaseJavaWithJavac
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
@@ -70,7 +70,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796354316788.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796359152561.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -80,7 +80,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 42s
+BUILD SUCCESSFUL in 2m 41s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_HGidaRTz.", "removed", null], ["Work phone", "dev_beAnvQ0H.", "on", null], ["Google sdk_gphone64_x86_64", "dev__hwBY5-3.", "on", null]], "records": {"todo": {"dev__hwBY5-3.": 2, "dev_beAnvQ0H.": 2, "(other)": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_HGidaRTz.", "removed", null], ["Work phone", "dev_beAnvQ0H.", "on", null], ["Google sdk_gphone64_x86_64", "dev__hwBY5-3.", "removed", "dev_X-UourcrGpKq"], ["Google sdk_gphone64_x86_64", "dev_X-Uourcr.", "on", null]], "records": {"todo": {"dev_X-Uourcr.": 2, "dev_beAnvQ0H.": 2, "(other)": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_HGidaRTz.", "removed", null], ["Work phone", "dev_beAnvQ0H.", "on", null], ["Google sdk_gphone64_x86_64", "dev__hwBY5-3.", "removed", "dev_X-UourcrGpKq"], ["Google sdk_gphone64_x86_64", "dev_X-Uourcr.", "on", null]], "records": {"todo": {"dev_X-Uourcr.": 2, "dev_beAnvQ0H.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_cMFGJqya.", "removed", null], ["Work phone", "dev_JJYN03rp.", "on", null], ["Google sdk_gphone64_x86_64", "dev_rUADhobU.", "on", null]], "records": {"todo": {"dev_JJYN03rp.": 2, "dev_rUADhobU.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_cMFGJqya.", "removed", null], ["Work phone", "dev_JJYN03rp.", "on", null], ["Google sdk_gphone64_x86_64", "dev_rUADhobU.", "removed", "dev_4VLAgYl2Jxs2"], ["Google sdk_gphone64_x86_64", "dev_4VLAgYl2.", "on", null]], "records": {"todo": {"dev_4VLAgYl2.": 2, "dev_JJYN03rp.": 2, "(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_cMFGJqya.", "removed", null], ["Work phone", "dev_JJYN03rp.", "on", null], ["Google sdk_gphone64_x86_64", "dev_rUADhobU.", "removed", "dev_4VLAgYl2Jxs2"], ["Google sdk_gphone64_x86_64", "dev_4VLAgYl2.", "on", null]], "records": {"todo": {"dev_4VLAgYl2.": 2, "dev_JJYN03rp.": 2, "(other)": 1}}}
 0 problems
 ```
