@@ -167,14 +167,11 @@ Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/039-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
+- Settings > Advanced: opened another app (com.google.android.apps.nexuslauncher)
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/040-settings-about.png)  
+![Settings > About](shots/039-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -183,35 +180,35 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_8q0mmomL.", "removed", null], ["Work phone", "dev_Z-sy_369.", "on", null], ["Google sdk_gphone64_x86_64", "dev_z4JyxwZm.", "on", null]], "records": {"todo": {"dev_Z-sy_369.": 2, "dev_z4JyxwZm.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_Nqvm-kVY.", "removed", null], ["Work phone", "dev_OCDhR5-u.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pjGgjAOi.", "on", null]], "records": {"todo": {"dev_OCDhR5-u.": 2, "dev_pjGgjAOi.": 2, "(other)": 1}}}
 
-![reinstalled: first open 1](shots/041-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/040-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/042-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/041-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/043-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/042-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/044-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/043-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/045-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/044-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_8q0mmomL.", "removed", null], ["Work phone", "dev_Z-sy_369.", "on", null], ["Google sdk_gphone64_x86_64", "dev_z4JyxwZm.", "removed", "dev_Hpf3OYGf2not"], ["Google sdk_gphone64_x86_64", "dev_Hpf3OYGf.", "on", null]], "records": {"todo": {"dev_Hpf3OYGf.": 2, "dev_Z-sy_369.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_Nqvm-kVY.", "removed", null], ["Work phone", "dev_OCDhR5-u.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pjGgjAOi.", "removed", "dev_2L6xRWzfeQ4b"], ["Google sdk_gphone64_x86_64", "dev_2L6xRWzf.", "on", null]], "records": {"todo": {"dev_2L6xRWzf.": 2, "dev_OCDhR5-u.": 2, "(other)": 1}}}
 
-![reinstalled: main screen](shots/046-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/045-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/047-plenty-connect-page.png)  
+![Plenty Connect page](shots/046-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/048-left-plenty-connect.png)  
+![left Plenty Connect](shots/047-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_8q0mmomL.", "removed", null], ["Work phone", "dev_Z-sy_369.", "on", null], ["Google sdk_gphone64_x86_64", "dev_z4JyxwZm.", "removed", "dev_Hpf3OYGf2not"], ["Google sdk_gphone64_x86_64", "dev_Hpf3OYGf.", "on", null]], "records": {"todo": {"dev_Hpf3OYGf.": 2, "dev_Z-sy_369.": 2, "(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_Nqvm-kVY.", "removed", null], ["Work phone", "dev_OCDhR5-u.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pjGgjAOi.", "removed", "dev_2L6xRWzfeQ4b"], ["Google sdk_gphone64_x86_64", "dev_2L6xRWzf.", "on", null]], "records": {"todo": {"dev_2L6xRWzf.": 2, "dev_OCDhR5-u.": 2, "(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -222,11 +219,11 @@ left Plenty Connect
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
 - Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
-- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Recipes: a meal on the plan with each recipe. Warranty: a warranty. Plants: a home with a plant in it. Files: Declan's settings with two clouds, from the old phone.
 - Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.15.0 on port 8787, data in /tmp/household-eFS4eX
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-HhtIKB
 ```
