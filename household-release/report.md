@@ -100,81 +100,49 @@ Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/026-settings-reminders-on.png)  
-Settings > Reminders, On
+![Settings > Notifications, Reminders, list changes](shots/026-settings-notifications-reminders-list-changes.png)  
+Settings > Notifications, Reminders, list changes
 
-- Settings > Reminders, On: opened a new screen or dialog
+- Settings > Notifications, Reminders, list changes: opened a new screen or dialog
 
-- Settings > When someone changes a list: changed something on the page
-
-![Settings > When someone changes a list (changed)](shots/027-settings-when-someone-changes-a-list-changed.png)  
-Settings > When someone changes a list (changed)
-
-![Settings > About When someone changes a list](shots/028-settings-about-when-someone-changes-a-list.png)  
-Settings > About When someone changes a list
-
-- Settings > About When someone changes a list: opened a new screen or dialog
-
-- Settings > When a new list is added: changed something on the page
-
-![Settings > When a new list is added (changed)](shots/029-settings-when-a-new-list-is-added-changed.png)  
-Settings > When a new list is added (changed)
-
-![Settings > About When a new list is added](shots/030-settings-about-when-a-new-list-is-added.png)  
-Settings > About When a new list is added
-
-- Settings > About When a new list is added: opened a new screen or dialog
-
-- Settings > Notification settings: opened another app (com.android.settings)
-
-![Settings > About Notification settings](shots/031-settings-about-notification-settings.png)  
-Settings > About Notification settings
-
-- Settings > About Notification settings: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/032-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/027-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Home Assistant, Not linked on your server](shots/033-settings-home-assistant-not-linked-on-your-server.png)  
+![Settings > Home Assistant, Not linked on your server](shots/028-settings-home-assistant-not-linked-on-your-server.png)  
 Settings > Home Assistant, Not linked on your server
 
 - Settings > Home Assistant, Not linked on your server: opened a new screen or dialog
 
-![Settings > Your data](shots/034-settings-your-data.png)  
+![Settings > Your data](shots/029-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Backups, No backups yet](shots/035-settings-backups-no-backups-yet.png)  
-Settings > Backups, No backups yet
-
-- Settings > Backups, No backups yet: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/036-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/030-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/037-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/031-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/038-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/032-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/039-settings-advanced.png)  
+![Settings > Advanced](shots/033-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/040-settings-about.png)  
+![Settings > About](shots/034-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -183,35 +151,35 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_2snGoAiX.", "removed", null], ["Work phone", "dev_wIXVNcp3.", "on", null], ["Google sdk_gphone64_x86_64", "dev_kz2u6faK.", "on", null]], "records": {"todo": {"dev_kz2u6faK.": 2, "dev_wIXVNcp3.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_3c5maVai.", "removed", null], ["Work phone", "dev_Tni5AJ49.", "on", null], ["Google sdk_gphone64_x86_64", "dev_UqLOj3gB.", "on", null]], "records": {"todo": {"dev_Tni5AJ49.": 2, "dev_UqLOj3gB.": 2, "(other)": 1}}}
 
-![reinstalled: first open 1](shots/041-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/035-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/042-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/036-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/043-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/037-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/044-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/038-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/045-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/039-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_2snGoAiX.", "removed", null], ["Work phone", "dev_wIXVNcp3.", "on", null], ["Google sdk_gphone64_x86_64", "dev_kz2u6faK.", "removed", "dev_KMXhh7y1bWX0"], ["Google sdk_gphone64_x86_64", "dev_KMXhh7y1.", "on", null]], "records": {"todo": {"dev_KMXhh7y1.": 2, "dev_wIXVNcp3.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_3c5maVai.", "removed", null], ["Work phone", "dev_Tni5AJ49.", "on", null], ["Google sdk_gphone64_x86_64", "dev_UqLOj3gB.", "removed", "dev_9icXhntB3mQt"], ["Google sdk_gphone64_x86_64", "dev_9icXhntB.", "on", null]], "records": {"todo": {"dev_9icXhntB.": 2, "dev_Tni5AJ49.": 2, "(other)": 1}}}
 
-![reinstalled: main screen](shots/046-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/040-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/047-plenty-connect-page.png)  
+![Plenty Connect page](shots/041-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/048-left-plenty-connect.png)  
+![left Plenty Connect](shots/042-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_2snGoAiX.", "removed", null], ["Work phone", "dev_wIXVNcp3.", "on", null], ["Google sdk_gphone64_x86_64", "dev_kz2u6faK.", "removed", "dev_KMXhh7y1bWX0"], ["Google sdk_gphone64_x86_64", "dev_KMXhh7y1.", "on", null]], "records": {"todo": {"dev_KMXhh7y1.": 2, "dev_wIXVNcp3.": 2, "(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_3c5maVai.", "removed", null], ["Work phone", "dev_Tni5AJ49.", "on", null], ["Google sdk_gphone64_x86_64", "dev_UqLOj3gB.", "removed", "dev_9icXhntB3mQt"], ["Google sdk_gphone64_x86_64", "dev_9icXhntB.", "on", null]], "records": {"todo": {"dev_9icXhntB.": 2, "dev_Tni5AJ49.": 2, "(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -222,11 +190,11 @@ left Plenty Connect
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
 - Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
-- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Recipes: a meal on the plan with each recipe. Warranty: a warranty. Plants: a home with a plant in it. Files: Declan's settings with two clouds, from the old phone.
 - Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.16.0 on port 8787, data in /tmp/household-w2SyXP
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-d7hfVy
 ```
