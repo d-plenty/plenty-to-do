@@ -1,15 +1,22 @@
 # screens: success
 
-- commit: 013d508d2d3dcd221f410ea2c19c9d08ff483ca6
+- commit: d6035146ff56260b2bfbeb2f3104658537e2b9b7
 - ref: main
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47495665468
-- time: 2026-12-05T08:28:46Z
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47528858623
+- time: 2026-12-05T14:32:53Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:171:66 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
@@ -25,11 +32,13 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/ma
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:402:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:328:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:335:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:357:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:433:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:356:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
@@ -38,12 +47,12 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/commons/src/ma
 
 > Task :app:compileFossDebugKotlin
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:181:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:258:127 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:261:72 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:285:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/MainActivity.kt:353:59 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:267:127 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:270:72 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/Dialogs.kt:294:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/MainActivity.kt:355:59 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/TodoStore.kt:554:104 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
-w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/TodoSync.kt:92:15 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
+w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/TodoSync.kt:100:15 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
 w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/plentysoftware/todo/WelcomeDialog.kt:57:94 Unnecessary non-null assertion (!!) on a non-null receiver of type 'AlertDialog'.
 
 > Task :app:compileFossDebugJavaWithJavac
@@ -55,7 +64,7 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796458358646.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796480177256.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/build/reports/problems/problems-report.html
 
@@ -65,36 +74,34 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 23s
+BUILD SUCCESSFUL in 2m 28s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
-/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
-/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
-/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
+/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+/home/runner/work/plenty-to-do/plenty-to-do/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  n = find(name, clickable_only=True) or n
+Screen: normal, 1080x2400
 
 ## light
 
 - light: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
-- Settings > Lists and look, Planner: opened a new screen or dialog
+- Settings > Lists and look, Sticky note: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Reminders, On: opened a new screen or dialog
-- Settings > When someone changes a list: changed something on the page
-- Settings > About When someone changes a list: opened a new screen or dialog
-- Settings > When a new list is added: changed something on the page
-- Settings > About When a new list is added: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
+- Settings > Notifications, Reminders, List changes: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Home Assistant, Needs Plenty Connect: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
-- Settings > Backups, No backups yet: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
@@ -102,24 +109,17 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog
 
-## dark
+## dark (true black)
 
-- dark: tab Lists, tab 2 of 3: opened To do, Nothing on it yet
-- Settings > Lists and look, Planner: opened a new screen or dialog
+- dark (true black): tab Lists, tab 2 of 3: opened To do, Nothing on it yet
+- Settings > Lists and look, Sticky note: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Reminders, On: opened a new screen or dialog
-- Settings > When someone changes a list: changed something on the page
-- Settings > About When someone changes a list: opened a new screen or dialog
-- Settings > When a new list is added: changed something on the page
-- Settings > About When a new list is added: opened a new screen or dialog
-- Settings > Notification settings: opened another app (com.android.settings)
-- Settings > About Notification settings: opened a new screen or dialog
+- Settings > Notifications, Reminders, List changes: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
 - Settings > Home Assistant, Needs Plenty Connect: opened a new screen or dialog
 - Settings > Your data: opened a new screen or dialog
-- Settings > Backups, No backups yet: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
