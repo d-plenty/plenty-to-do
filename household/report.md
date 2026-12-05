@@ -100,78 +100,49 @@ Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Reminders, On](shots/026-settings-reminders-on.png)  
-Settings > Reminders, On
+![Settings > Notifications, Reminders, list changes](shots/026-settings-notifications-reminders-list-changes.png)  
+Settings > Notifications, Reminders, list changes
 
-- Settings > Reminders, On: opened a new screen or dialog
+- Settings > Notifications, Reminders, list changes: opened a new screen or dialog
 
-- Settings > When someone changes a list: changed something on the page
-
-![Settings > When someone changes a list (changed)](shots/027-settings-when-someone-changes-a-list-changed.png)  
-Settings > When someone changes a list (changed)
-
-![Settings > About When someone changes a list](shots/028-settings-about-when-someone-changes-a-list.png)  
-Settings > About When someone changes a list
-
-- Settings > About When someone changes a list: opened a new screen or dialog
-
-- Settings > When a new list is added: changed something on the page
-
-![Settings > When a new list is added (changed)](shots/029-settings-when-a-new-list-is-added-changed.png)  
-Settings > When a new list is added (changed)
-
-![Settings > About When a new list is added](shots/030-settings-about-when-a-new-list-is-added.png)  
-Settings > About When a new list is added
-
-- Settings > About When a new list is added: opened a new screen or dialog
-
-- Settings > Notification settings: opened another app (com.android.settings)
-
-![Settings > About Notification settings](shots/031-settings-about-notification-settings.png)  
-Settings > About Notification settings
-
-- Settings > About Notification settings: opened a new screen or dialog
-
-![Settings > Plenty Connect](shots/032-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/027-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Home Assistant, Not linked on your server](shots/033-settings-home-assistant-not-linked-on-your-server.png)  
+![Settings > Home Assistant, Not linked on your server](shots/028-settings-home-assistant-not-linked-on-your-server.png)  
 Settings > Home Assistant, Not linked on your server
 
 - Settings > Home Assistant, Not linked on your server: opened a new screen or dialog
 
-![Settings > Your data](shots/034-settings-your-data.png)  
+![Settings > Your data](shots/029-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Backups, No backups yet](shots/035-settings-backups-no-backups-yet.png)  
-Settings > Backups, No backups yet
-
-- Settings > Backups, No backups yet: opened a new screen or dialog
-
-![Settings > Recycle bin](shots/036-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/030-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/037-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/031-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/038-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/032-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-- Settings > Advanced: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Advanced](shots/033-settings-advanced.png)  
+Settings > Advanced
+
+- Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/039-settings-about.png)  
+![Settings > About](shots/034-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -180,35 +151,35 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_Nqvm-kVY.", "removed", null], ["Work phone", "dev_OCDhR5-u.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pjGgjAOi.", "on", null]], "records": {"todo": {"dev_OCDhR5-u.": 2, "dev_pjGgjAOi.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_CFPQFyW5.", "removed", null], ["Work phone", "dev_VbbRKAYq.", "on", null], ["Google sdk_gphone64_x86_64", "dev_JTAZyy2m.", "on", null]], "records": {"todo": {"dev_JTAZyy2m.": 2, "dev_VbbRKAYq.": 2, "(other)": 1}}}
 
-![reinstalled: first open 1](shots/040-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/035-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/041-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/036-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/042-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/037-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/043-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/038-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-![reinstalled: first open 4](shots/044-reinstalled-first-open-4.png)  
+![reinstalled: first open 4](shots/039-reinstalled-first-open-4.png)  
 reinstalled: first open 4
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_Nqvm-kVY.", "removed", null], ["Work phone", "dev_OCDhR5-u.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pjGgjAOi.", "removed", "dev_2L6xRWzfeQ4b"], ["Google sdk_gphone64_x86_64", "dev_2L6xRWzf.", "on", null]], "records": {"todo": {"dev_2L6xRWzf.": 2, "dev_OCDhR5-u.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_CFPQFyW5.", "removed", null], ["Work phone", "dev_VbbRKAYq.", "on", null], ["Google sdk_gphone64_x86_64", "dev_JTAZyy2m.", "removed", "dev_Qj8vAks5zz5e"], ["Google sdk_gphone64_x86_64", "dev_Qj8vAks5.", "on", null]], "records": {"todo": {"dev_Qj8vAks5.": 2, "dev_VbbRKAYq.": 2, "(other)": 1}}}
 
-![reinstalled: main screen](shots/045-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/040-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/046-plenty-connect-page.png)  
+![Plenty Connect page](shots/041-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/047-left-plenty-connect.png)  
+![left Plenty Connect](shots/042-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_Nqvm-kVY.", "removed", null], ["Work phone", "dev_OCDhR5-u.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pjGgjAOi.", "removed", "dev_2L6xRWzfeQ4b"], ["Google sdk_gphone64_x86_64", "dev_2L6xRWzf.", "on", null]], "records": {"todo": {"dev_2L6xRWzf.": 2, "dev_OCDhR5-u.": 2, "(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_CFPQFyW5.", "removed", null], ["Work phone", "dev_VbbRKAYq.", "on", null], ["Google sdk_gphone64_x86_64", "dev_JTAZyy2m.", "removed", "dev_Qj8vAks5zz5e"], ["Google sdk_gphone64_x86_64", "dev_Qj8vAks5.", "on", null]], "records": {"todo": {"dev_Qj8vAks5.": 2, "dev_VbbRKAYq.": 2, "(other)": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -225,5 +196,5 @@ left Plenty Connect
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.16.0 on port 8787, data in /tmp/household-HhtIKB
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-coL7s4
 ```
