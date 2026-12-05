@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 61996b679adb0fdedffa34e106adbe2c836eebd3
+- commit: f42b43958865527e243120397c987e49d1bdbdc3
 - ref: main
-- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47531664762
-- time: 2026-12-05T15:23:06Z
+- run: https://github.com/plentysoftware/plenty-to-do/actions/runs/47538116719
+- time: 2026-12-05T16:18:46Z
 
 ## Errors
 ```
@@ -75,13 +75,13 @@ w: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/
 > Task :app:mergeFossReleaseJavaResource
 > Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:minifyFossReleaseWithR8
-> Task :app:compileFossReleaseArtProfile
 > Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:compileFossReleaseArtProfile
 > Task :app:optimizeFossReleaseResources
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796483383465.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796486685101.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -91,7 +91,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 34s
+BUILD SUCCESSFUL in 2m 53s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-to-do/plenty-to-do/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -121,13 +121,13 @@ Screen: normal, 1080x2400
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: opened in the browser (already open)
 - Settings > About: opened a new screen or dialog
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_3c5maVai.", "removed", null], ["Work phone", "dev_Tni5AJ49.", "on", null], ["Google sdk_gphone64_x86_64", "dev_UqLOj3gB.", "on", null]], "records": {"todo": {"dev_Tni5AJ49.": 2, "dev_UqLOj3gB.": 2, "(other)": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_3c5maVai.", "removed", null], ["Work phone", "dev_Tni5AJ49.", "on", null], ["Google sdk_gphone64_x86_64", "dev_UqLOj3gB.", "removed", "dev_9icXhntB3mQt"], ["Google sdk_gphone64_x86_64", "dev_9icXhntB.", "on", null]], "records": {"todo": {"dev_9icXhntB.": 2, "dev_Tni5AJ49.": 2, "(other)": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_3c5maVai.", "removed", null], ["Work phone", "dev_Tni5AJ49.", "on", null], ["Google sdk_gphone64_x86_64", "dev_UqLOj3gB.", "removed", "dev_9icXhntB3mQt"], ["Google sdk_gphone64_x86_64", "dev_9icXhntB.", "on", null]], "records": {"todo": {"dev_9icXhntB.": 2, "dev_Tni5AJ49.": 2, "(other)": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_r5YlMDyr.", "removed", null], ["Work phone", "dev_kqNgkKwn.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pLZrep5H.", "on", null]], "records": {"todo": {"dev_kqNgkKwn.": 2, "dev_pLZrep5H.": 2, "(other)": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_r5YlMDyr.", "removed", null], ["Work phone", "dev_kqNgkKwn.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pLZrep5H.", "removed", "dev_bwKQDtABkfEn"], ["Google sdk_gphone64_x86_64", "dev_bwKQDtAB.", "on", null]], "records": {"todo": {"dev_bwKQDtAB.": 2, "dev_kqNgkKwn.": 2, "(other)": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_r5YlMDyr.", "removed", null], ["Work phone", "dev_kqNgkKwn.", "on", null], ["Google sdk_gphone64_x86_64", "dev_pLZrep5H.", "removed", "dev_bwKQDtABkfEn"], ["Google sdk_gphone64_x86_64", "dev_bwKQDtAB.", "on", null]], "records": {"todo": {"dev_bwKQDtAB.": 2, "dev_kqNgkKwn.": 2, "(other)": 1}}}
 0 problems
 ```
